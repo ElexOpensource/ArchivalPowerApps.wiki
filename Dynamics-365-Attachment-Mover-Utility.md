@@ -1,4 +1,4 @@
-### Dynamics 365 “Attachment Migrator” is a tool that helps migrates files from local folder to Dynamics 365 (CE) as notes attachment using user preferred approaches. As of now three approaches are supported by the application and this is extensible.
+Dynamics 365 “Attachment Migrator” is a tool that helps migrates files from local folder to Dynamics 365 (CE) as notes attachment using user preferred approaches. As of now three approaches are supported by the application and this is extensible.
 
 1. Azureblob Storage : Local files will be moved to Azure blob from where using Power Automate flow it will be moved to Dynamics
 1. Staging Entity:Local files will be moved to a staging entity in CRM from where using Power Automate Flow it will be moved to Dynamics entity.
