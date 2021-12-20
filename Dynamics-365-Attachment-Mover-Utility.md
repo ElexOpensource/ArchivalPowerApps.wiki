@@ -6,11 +6,12 @@ Dynamics 365 “Attachment Migrator” is a tool that helps migrates files from 
 
 ### System Requirements
 1.	The local folder should contain a single json file which has the metadata containing the entity logical names, unique identifier of all the records (technically called as GUID), file name, isannotation and filefield name.
-2.	The documents will be uploaded based on the isannotation field:-
+1.	The documents will be uploaded based on the isannotation field:-
 a. if the condition is “True”, the file will be uploaded to the CRM entity.
 b. if the condition is “False”, the content of the documents will be stored in the filefield name i.e. specified in the metadata to the record an entity.
-3.	The user should have an active storage account in their Azure subscription.
-3.	Approaches
+1.	The user should have an active storage account in their Azure subscription.
+1.	Approaches
+
 Title	Brief Internals
 Azure Blob	We are uploading a file from the local folder to a storage account in Azure container using desktop tool for the console application (command prompt).
 After files are moved to the azure storage account, the power automate flow will be triggered which will transfer files from azure storage container to the specific record of the entities in Dynamics 365 (CE) based on the isannotation value(True/False).
