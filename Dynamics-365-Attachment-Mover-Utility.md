@@ -5,8 +5,8 @@ Dynamics 365 “Attachment Migrator” is a tool that helps migrates files from 
 1. Sharepoint: Local files will be moved to a folder in Sharepoint from where using Power Automate workflow it will be moved to Dynamics.
 
 ### System Requirements
-1.	.NET Framework 4.7.2
-1.	An active Azure Subscription 
-1.      An active Dynamics 365 subscription
-1.      An active sharepoint subscription
-1.      A relatively faster internet connection to transmit files
+1. .NET Framework 4.7.2
+1. An active Azure Subscription 
+1. An active Dynamics 365 subscription
+1. An active sharepoint subscription
+1. A relatively faster internet connection to transmit files
